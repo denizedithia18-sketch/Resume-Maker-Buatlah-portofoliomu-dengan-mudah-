@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume Maker: Buatlah portofoliomu sendiri!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Resume Maker</h1>
+        <p>Isi form di bawah ini dan lihat hasilnya</p>
+    </header>
+    
+    <main class="container">
+        <section class="editor-section">
+            <form id="resume-form">
+
+                <fieldset>
+                    <legend>Informasi Pribadi</legend>
+                    <div class="form-group">
+                        <label for="input-nama">Nama Lengkap</label>
+                        <input type="text" id="input-nama" placeholder="Contoh: Deniz William">
+                    </div>
+                    <div class="form-group">
+                        <label for="input-jabatan">Jabatan/Role</label>
+                        <input type="text" id="input-jabatan" placeholder="Contoh: Frontend/Backend Developer">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Kontak</legend>
+                    <input type="email" id="input-email" placeholder="Email">
+                    <input type="Tel" id="input-phone" placeholder="Nomor Telepon">
+                </fieldset>
+
+                <fieldset>
+                    <legend>Pengalaman Kerja</legend>
+                    <textarea id="input-pengalaman" rows="5" placeholder="Ceritakan pengalaman kerjamu..."></textarea>
+                </fieldset>
+
+                <button type="button" onclick="window.print()" class="btn-print">Cetak ke PDF</button>
+            </form>
+        </section>
+
+        <section class="preview-section" id="resume-preview">
+            <div class="resume-paper">
+                <header class="resume-header">
+                    <h1 id="display-nama">Nama Anda</h1>
+                    <h3 id="display-jabatan">Jabatan Anda</h3>
+                </header>
+
+                <div class="resume-body">
+                    <div class="contact-info">
+                        <span id="display-email">email@anda.com</span>
+                        <span id="display-phone">08123456789</span>
+                    </div>
+                
+                <br>
+
+                <section>
+                    <h4>Pengalaman Profesional</h4>
+                    <p id="display-pengalaman">Detail pengalaman anda akan muncul disini secara otomatis saat anda mengetik</p>
+                </section>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
